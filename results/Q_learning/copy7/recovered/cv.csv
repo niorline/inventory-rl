@@ -1,0 +1,17 @@
+﻿mode;alpha;delta;mean_cv;selected
+inventory;0.1;0.9;97.05;False
+inventory;0.1;0.95;115.37;False
+inventory;0.7;0.9;91.7;True
+inventory;0.7;0.95;95.4;False
+position;0.1;0.9;61.31;False
+position;0.1;0.95;60.71;False
+position;0.7;0.9;55.84;True
+position;0.7;0.95;56.18;False
+days;0.1;0.9;117.72;False
+days;0.1;0.95;185.11;False
+days;0.7;0.9;76.79;True
+days;0.7;0.95;81.78;False
+full;0.1;0.9;291.31;True
+full;0.1;0.95;318.8;False
+full;0.7;0.9;304.59;False
+full;0.7;0.95;319.56;False
