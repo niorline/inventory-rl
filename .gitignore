@@ -12,3 +12,4 @@ notebooks/Archieve/
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+/update_summary.py
